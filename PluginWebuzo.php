@@ -153,21 +153,6 @@ class PluginWebuzo extends ServerPlugin
     }
 
     /**
-     * Show views that might be specific to this plugin.
-     * This content should be echoed out not returned
-     *
-     * @param UserPackage $user_package
-     * @param CE_Controller_Action $action
-     * @return html
-     */
-    public function show_publicviews($user_package, $action)
-    {
-		//echo 'This is public view';
-		
-		return true;
-    }
-
-    /**
      * Preps for account creation or update.
      * @param <type> $args
      */
